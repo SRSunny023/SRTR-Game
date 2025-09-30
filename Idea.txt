@@ -1,0 +1,65 @@
+-----------SRTR Game-----------
+
+
+
+
+
+
+-----------Menu-----------
+{
+    1. Play
+    2. Stock Exchange
+    3. Bank
+    4. Shop
+    5. About
+    6. Exit
+}
+
+
+
+
+
+
+
+-----------Play-----------
+{
+    Cash:   TR$
+
+    Bank:   TR$
+
+    1.  Guess The Number
+    2.  Quiz
+    3.  Rock Paper Scissor
+    4.  Word Search Puzzle
+    5.  Hand Cricket
+}
+
+
+
+
+
+
+-------------Stock Exchange-----------------
+{
+    
+    Stock Name          Primary Price       Price Change (Every 1 Minute)
+    
+    1. Cold Drinks      Rand()%11           Rand()%11 +-
+    2. Mobile           Rand()%11           Rand()%11 +-
+    3. Cricket          Rand()%11           Rand()%11 +-
+    4. Football         Rand()%11           Rand()%11 +-
+    5. Clothes          Rand()%11           Rand()%11 +-
+}
+
+
+
+
+1.  Mango       (Price Per Unit = 11 TR$)
+2.  Guava       (Price Per Unit = 10 TR$)
+3.  Wood Apple  (Price Per Unit = 09 TR$)
+4.  Water Melon (Price Per Unit = 08 TR$)
+5.  Biriyani    (Price Per Unit = 07 TR$)
+6.  Soup        (Price Per Unit = 06 TR$)
+7.  Halim       (Price Per Unit = 05 TR$)
+8.  Mushrum     (Price Per Unit = 04 TR$)
+9.  Noodles     (Price Per Unit = 03 TR$)

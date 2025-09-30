@@ -1,0 +1,34 @@
+---------------------------------------About----------------------------------------------
+|                                                                                        |
+|    Welcome To SRTR Game.                                                               |
+|                                                                                        |
+|    Creator: Siamur Rahman Sunny.                                                       |
+|                                                                                        |
+|    Programming Language Used To Create This Game Is C Programming Language.            |
+|                                                                                        |
+|    We Have These Minigames In SRTR Game                                                |
+|                                                                                        |
+|    1.  Guess The Number                                                                |
+|    2.  Quiz                                                                            |
+|    3.  Rock Paper Scissor                                                              |
+|    4.  Word Search Puzzle                                                              |
+|    5.  Hand Cricket                                                                    |
+|                                                                                        |
+|    Many More Games Will Come In The Upcoming Updates...                                |
+|                                                                                        |
+|    You Can't Directly Play All The Games.                                              |
+|                                                                                        |
+|    First Of All Only Guess The Number Game Will be Unlocked.                           |
+|                                                                                        |
+|    By Playing This You Have To Earn TR$ -> It's The Currency of This Game.             |
+|                                                                                        |
+|    With That TR$ You Have To Unlock The Games.                                         |
+|                                                                                        |
+|    You Have To Deposit Cash To The Bank Regularly. Otherwise You May Lost The Cash.    |
+|                                                                                        |
+|    Also Don't Forget To Deposit Cash Before Leaving Because Only Bank Will Be Save.    |
+|                                                                                        |
+|    After Leaving Cash Disappear But Your Bank Value Wont Disappear. So Deposit Cash.   |
+|                                                                                        |
+|    Thanks For Trying This Game.                                                        |
+------------------------------------------------------------------------------------------
